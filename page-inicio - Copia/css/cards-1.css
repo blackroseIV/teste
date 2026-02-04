@@ -2,11 +2,47 @@
    CONFIGURAÇÃO GERAL DA SEÇÃO
    ============================================================ */
 .services-section {
-    background-color: #000000;
-    padding: 80px 20px;
+    background-color: #060607;
+    padding: 130px 20px;
     text-align: center;
     color: #ffffff;
     font-family: 'Inter', sans-serif;
+    position: relative;
+    overflow: visible;
+}
+
+.services-section::before,
+.services-section::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 90px;
+    pointer-events: none;
+}
+
+.services-section::before {
+    top: 0;
+    transform: translateY(-90px);
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.12) 0%,
+        rgba(20, 20, 24, 0.55) 45%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    box-shadow: 0 30px 35px rgba(0, 0, 0, 0.7);
+}
+
+.services-section::after {
+    bottom: 0;
+    transform: translateY(90px);
+    background: linear-gradient(
+        0deg,
+        rgba(255, 255, 255, 0.1) 0%,
+        rgba(18, 18, 22, 0.6) 50%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    box-shadow: 0 -30px 35px rgba(0, 0, 0, 0.7);
 }
 
 .main-title {
